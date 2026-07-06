@@ -1,0 +1,15 @@
+# Ignorar carpetas de otros deberes
+Deber 11/
+
+# Ignorar archivos de instrucciones del profesor
+act._12_liderazgo_en_crisis.docx
+
+# Ignorar la imagen temporal en la raíz (ya está copiada en assets/)
+/Ejemplo_Liderazgo.png
+
+# Ignorar archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vs/
+.idea/
+.vscode/
